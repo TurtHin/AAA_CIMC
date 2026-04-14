@@ -1,0 +1,14 @@
+{
+    "folders": [
+        {
+            "path": "."
+        },
+        {
+            "path": ".."
+        }
+    ],
+    "settings": {
+        "stm32cube-ide-clangd.path": "cube"
+    },
+    "extensions": {}
+}
